@@ -12,9 +12,18 @@ api.interceptors.request.use((config) => {
   return config;
 });
 
-export const getWorkEntries = async (params = {}) => {
+const selectedFilters = (filters) => Object.fromEntries(
+  Object.entries(filters).filter(([, value]) => value !== '')
+);
+
+export const getCostReport = async (filters = {}) => {
+  const response = await api.get('reports/costs/', { params: selectedFilters(filters) });
+  return response.data;
+};
+
+export const getWorkEntries = async (filters = {}) => {
   try {
-    const response = await api.get('work-entries/', { params });
+    const response = await api.get('work-entries/', { params: selectedFilters(filters) });
     return response.data; 
   } catch (error) {
     throw error.response?.data || { detail: 'Ошибка загрузки журнала' };

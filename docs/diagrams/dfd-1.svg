@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800" role="img" aria-label="DFD-1. Обработка запросов"><title>DFD-1. Обработка запросов</title><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#42655d"/></marker><style>.background{fill:#f8faf8}.box,.store,.external,.node,.lane,.end{stroke:#365952;stroke-width:1.5}.box{fill:#fff}.store{fill:#edf5ff}.external{fill:#fff5df}.node{fill:#e3f1e9}.lane{fill:#f0f5f3}.end{fill:#fff;stroke-width:3}.flow,.branch{fill:none;stroke:#42655d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.branch{stroke:#8a9f98}.heading,.subtitle,.label,.body,.small{fill:#183832;font-family:Arial,sans-serif}.heading{font-size:25px;font-weight:bold}.label{font-size:16px;font-weight:bold}.subtitle,.body{font-size:15px}.small{font-size:13px}.subtitle{fill:#4f6b64}</style></defs>
+<rect x="0" y="0" width="1440" height="800" rx="0" class="background"/>
+<text x="35" y="43" class="heading" text-anchor="start"><tspan x="35" dy="0">DFD-1. Обработка запросов</tspan></text>
+<text x="35" y="70" class="subtitle" text-anchor="start"><tspan x="35" dy="0">Декомпозиция процесса 0 · Внешние потоки детализированы</tspan></text>
+<rect x="34" y="108" width="135" height="82" rx="9" class="external"/>
+<text x="101.5" y="135" class="label" text-anchor="middle"><tspan x="101.5" dy="0">E1, E2, E3</tspan></text>
+<rect x="535" y="108" width="300" height="82" rx="9" class="node"/>
+<text x="685" y="135" class="label" text-anchor="middle"><tspan x="685" dy="0">1.0 · Управлять доступом</tspan></text>
+<rect x="1150" y="108" width="255" height="82" rx="9" class="store"/>
+<text x="1277.5" y="135" class="label" text-anchor="middle"><tspan x="1277.5" dy="0">D1 · Учётные записи и токены</tspan></text>
+<polyline points="169,137 535,137" class="flow" marker-end="url(#arr)"/>
+<polyline points="535,170 169,170" class="flow" marker-end="url(#arr)"/>
+<text x="352" y="128" class="small" text-anchor="middle"><tspan x="352" dy="0">F01/F03 · Вход; F05 · Пользователи, группы</tspan></text>
+<text x="352" y="161" class="small" text-anchor="middle"><tspan x="352" dy="0">F02/F04 · Токен, профиль; F06 · Ответ формы</tspan></text>
+<polyline points="835,137 1150,137" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="128" class="small" text-anchor="middle"><tspan x="992" dy="0">Данные пользователей и токены</tspan></text>
+<polyline points="1150,170 835,170" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="161" class="small" text-anchor="middle"><tspan x="992" dy="0">Права, учётные данные, токен</tspan></text>
+<rect x="34" y="252" width="135" height="82" rx="9" class="external"/>
+<text x="101.5" y="279" class="label" text-anchor="middle"><tspan x="101.5" dy="0">E1, E2, E3</tspan></text>
+<rect x="535" y="252" width="300" height="82" rx="9" class="node"/>
+<text x="685" y="279" class="label" text-anchor="middle"><tspan x="685" dy="0">2.0 · Управлять справочниками</tspan></text>
+<rect x="1150" y="252" width="255" height="82" rx="9" class="store"/>
+<text x="1277.5" y="279" class="label" text-anchor="middle"><tspan x="1277.5" dy="0">D2 · Справочники и посевы</tspan></text>
+<polyline points="169,281 535,281" class="flow" marker-end="url(#arr)"/>
+<polyline points="535,314 169,314" class="flow" marker-end="url(#arr)"/>
+<text x="352" y="272" class="small" text-anchor="middle"><tspan x="352" dy="0">F01/F03 · Запрос справочников; F05 · Данные</tspan></text>
+<text x="352" y="305" class="small" text-anchor="middle"><tspan x="352" dy="0">F02/F04 · Справочники; F06 · Ответ формы</tspan></text>
+<polyline points="835,281 1150,281" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="272" class="small" text-anchor="middle"><tspan x="992" dy="0">Записи справочников</tspan></text>
+<polyline points="1150,314 835,314" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="305" class="small" text-anchor="middle"><tspan x="992" dy="0">Поля, культуры, сезоны, посевы</tspan></text>
+<rect x="34" y="430" width="135" height="82" rx="9" class="external"/>
+<text x="101.5" y="457" class="label" text-anchor="middle"><tspan x="101.5" dy="0">E1, E2</tspan></text>
+<rect x="535" y="430" width="300" height="82" rx="9" class="node"/>
+<text x="685" y="457" class="label" text-anchor="middle"><tspan x="685" dy="0">3.0 · Обработать журнал</tspan></text>
+<rect x="1150" y="430" width="255" height="82" rx="9" class="store"/>
+<text x="1277.5" y="457" class="label" text-anchor="middle"><tspan x="1277.5" dy="0">D3 · Записи о работах</tspan></text>
+<polyline points="169,459 535,459" class="flow" marker-end="url(#arr)"/>
+<polyline points="535,492 169,492" class="flow" marker-end="url(#arr)"/>
+<text x="352" y="450" class="small" text-anchor="middle"><tspan x="352" dy="0">F01/F03 · Фильтры; F01 · Изменение</tspan></text>
+<text x="352" y="483" class="small" text-anchor="middle"><tspan x="352" dy="0">F02/F04 · Журнал, запись или ошибка</tspan></text>
+<polyline points="835,459 1150,459" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="450" class="small" text-anchor="middle"><tspan x="992" dy="0">Создание, обновление, ID удаления</tspan></text>
+<polyline points="1150,492 835,492" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="483" class="small" text-anchor="middle"><tspan x="992" dy="0">Сохранённые работы</tspan></text>
+<rect x="34" y="608" width="135" height="82" rx="9" class="external"/>
+<text x="101.5" y="635" class="label" text-anchor="middle"><tspan x="101.5" dy="0">E2</tspan></text>
+<rect x="535" y="608" width="300" height="82" rx="9" class="node"/>
+<text x="685" y="635" class="label" text-anchor="middle"><tspan x="685" dy="0">4.0 · Рассчитать сводку</tspan></text>
+<rect x="1150" y="608" width="255" height="82" rx="9" class="store"/>
+<text x="1277.5" y="635" class="label" text-anchor="middle"><tspan x="1277.5" dy="0">D2, D3 · Справочники и работы</tspan></text>
+<polyline points="169,637 535,637" class="flow" marker-end="url(#arr)"/>
+<polyline points="535,670 169,670" class="flow" marker-end="url(#arr)"/>
+<text x="352" y="628" class="small" text-anchor="middle"><tspan x="352" dy="0">F03 · Токен и фильтры отчёта</tspan></text>
+<text x="352" y="661" class="small" text-anchor="middle"><tspan x="352" dy="0">F04 · Отчёт или ошибка</tspan></text>
+<polyline points="1150,670 835,670" class="flow" marker-end="url(#arr)"/>
+<text x="992" y="661" class="small" text-anchor="middle"><tspan x="992" dy="0">Площадь, посевы и затраты</tspan></text>
+<polyline points="1277,334 1277,376 691,376 691,430" class="flow" marker-end="url(#arr)"/>
+<text x="990" y="368" class="small" text-anchor="middle"><tspan x="990" dy="0">D2 → 3.0 · Поле, сезон и выбранный посев</tspan></text>
+<text x="42" y="744" class="body" text-anchor="start"><tspan x="42" dy="0">Данные об учётной записи и правах (D1) используются для доступа к процессам 2.0–4.0.</tspan></text>
+<text x="42" y="770" class="body" text-anchor="start"><tspan x="42" dy="0">Фильтры, аутентификация и ошибки входят в соответствующие внешние потоки F01–F06.</tspan></text>
+</svg>

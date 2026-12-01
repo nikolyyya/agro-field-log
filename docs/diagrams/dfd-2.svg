@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1410" height="745" viewBox="0 0 1410 745" role="img" aria-label="DFD-2. Обработка записей журнала"><title>DFD-2. Обработка записей журнала</title><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#42655d"/></marker><style>.background{fill:#f8faf8}.box,.store,.external,.node,.lane,.end{stroke:#365952;stroke-width:1.5}.box{fill:#fff}.store{fill:#edf5ff}.external{fill:#fff5df}.node{fill:#e3f1e9}.lane{fill:#f0f5f3}.end{fill:#fff;stroke-width:3}.flow,.branch{fill:none;stroke:#42655d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.branch{stroke:#8a9f98}.heading,.subtitle,.label,.body,.small{fill:#183832;font-family:Arial,sans-serif}.heading{font-size:25px;font-weight:bold}.label{font-size:16px;font-weight:bold}.subtitle,.body{font-size:15px}.small{font-size:13px}.subtitle{fill:#4f6b64}</style></defs>
+<rect x="0" y="0" width="1410" height="745" rx="0" class="background"/>
+<text x="35" y="43" class="heading" text-anchor="start"><tspan x="35" dy="0">DFD-2. Обработка записей журнала</tspan></text>
+<text x="35" y="70" class="subtitle" text-anchor="start"><tspan x="35" dy="0">Декомпозиция 3.0 · Чтение, валидация, запись и удаление</tspan></text>
+<rect x="42" y="108" width="122" height="77" rx="9" class="external"/>
+<text x="103" y="135" class="label" text-anchor="middle"><tspan x="103" dy="0">E1, E2</tspan></text>
+<rect x="495" y="108" width="325" height="77" rx="9" class="node"/>
+<text x="657.5" y="135" class="label" text-anchor="middle"><tspan x="657.5" dy="0">3.1 · Выбрать записи</tspan></text>
+<rect x="1110" y="108" width="252" height="77" rx="9" class="store"/>
+<text x="1236" y="135" class="label" text-anchor="middle"><tspan x="1236" dy="0">D2, D3 · Посевы и работы</tspan></text>
+<polyline points="164,136 495,136" class="flow" marker-end="url(#arr)"/>
+<polyline points="495,166 164,166" class="flow" marker-end="url(#arr)"/>
+<text x="330" y="128" class="small" text-anchor="middle"><tspan x="330" dy="0">F01/F03 · Фильтры или ID записи</tspan></text>
+<text x="330" y="158" class="small" text-anchor="middle"><tspan x="330" dy="0">F02/F04 · Список, запись или ошибка</tspan></text>
+<polyline points="1110,166 820,166" class="flow" marker-end="url(#arr)"/>
+<text x="965" y="158" class="small" text-anchor="middle"><tspan x="965" dy="0">Посевы, поля, сезоны, работы</tspan></text>
+<rect x="42" y="252" width="122" height="77" rx="9" class="external"/>
+<text x="103" y="279" class="label" text-anchor="middle"><tspan x="103" dy="0">E1</tspan></text>
+<rect x="495" y="252" width="325" height="77" rx="9" class="node"/>
+<text x="657.5" y="279" class="label" text-anchor="middle"><tspan x="657.5" dy="0">3.2 · Проверить поля и дату</tspan></text>
+<rect x="1110" y="252" width="252" height="77" rx="9" class="store"/>
+<text x="1236" y="279" class="label" text-anchor="middle"><tspan x="1236" dy="0">D2 · Посевы и сезоны</tspan></text>
+<polyline points="164,280 495,280" class="flow" marker-end="url(#arr)"/>
+<polyline points="495,310 164,310" class="flow" marker-end="url(#arr)"/>
+<text x="330" y="272" class="small" text-anchor="middle"><tspan x="330" dy="0">F01 · Токен и поля изменения</tspan></text>
+<text x="330" y="302" class="small" text-anchor="middle"><tspan x="330" dy="0">F02 · Ошибка валидации</tspan></text>
+<polyline points="1110,310 820,310" class="flow" marker-end="url(#arr)"/>
+<text x="965" y="302" class="small" text-anchor="middle"><tspan x="965" dy="0">Посев и границы сезона</tspan></text>
+<rect x="42" y="432" width="122" height="77" rx="9" class="external"/>
+<text x="103" y="459" class="label" text-anchor="middle"><tspan x="103" dy="0">E1</tspan></text>
+<rect x="495" y="432" width="325" height="77" rx="9" class="node"/>
+<text x="657.5" y="459" class="label" text-anchor="middle"><tspan x="657.5" dy="0">3.3 · Записать работу</tspan></text>
+<rect x="1110" y="432" width="252" height="77" rx="9" class="store"/>
+<text x="1236" y="459" class="label" text-anchor="middle"><tspan x="1236" dy="0">D3 · Работы</tspan></text>
+<polyline points="164,460 495,460" class="flow" marker-end="url(#arr)"/>
+<polyline points="495,490 164,490" class="flow" marker-end="url(#arr)"/>
+<text x="330" y="452" class="small" text-anchor="middle"><tspan x="330" dy="0">F01 · Токен, метод и ID при обновлении</tspan></text>
+<text x="330" y="482" class="small" text-anchor="middle"><tspan x="330" dy="0">F02 · Сохранённая запись или ошибка</tspan></text>
+<polyline points="1110,490 820,490" class="flow" marker-end="url(#arr)"/>
+<text x="965" y="482" class="small" text-anchor="middle"><tspan x="965" dy="0">Сохранённая запись</tspan></text>
+<rect x="42" y="608" width="122" height="77" rx="9" class="external"/>
+<text x="103" y="635" class="label" text-anchor="middle"><tspan x="103" dy="0">E1</tspan></text>
+<rect x="495" y="608" width="325" height="77" rx="9" class="node"/>
+<text x="657.5" y="635" class="label" text-anchor="middle"><tspan x="657.5" dy="0">3.4 · Удалить работу</tspan></text>
+<rect x="1110" y="608" width="252" height="77" rx="9" class="store"/>
+<text x="1236" y="635" class="label" text-anchor="middle"><tspan x="1236" dy="0">D3 · Работы</tspan></text>
+<polyline points="164,636 495,636" class="flow" marker-end="url(#arr)"/>
+<polyline points="495,666 164,666" class="flow" marker-end="url(#arr)"/>
+<text x="330" y="628" class="small" text-anchor="middle"><tspan x="330" dy="0">F01 · Токен и ID записи</tspan></text>
+<text x="330" y="658" class="small" text-anchor="middle"><tspan x="330" dy="0">F02 · Статус удаления или ошибка</tspan></text>
+<polyline points="1110,666 820,666" class="flow" marker-end="url(#arr)"/>
+<text x="965" y="658" class="small" text-anchor="middle"><tspan x="965" dy="0">Запись по ID</tspan></text>
+<polyline points="652,329 652,432" class="flow" marker-end="url(#arr)"/>
+<text x="665" y="385" class="small" text-anchor="start"><tspan x="665" dy="0">Проверенные поля работы</tspan></text>
+<polyline points="820,455 1110,455" class="flow" marker-end="url(#arr)"/>
+<text x="966" y="447" class="small" text-anchor="middle"><tspan x="966" dy="0">Новая версия записи</tspan></text>
+<polyline points="820,631 1110,631" class="flow" marker-end="url(#arr)"/>
+<text x="966" y="623" class="small" text-anchor="middle"><tspan x="966" dy="0">ID удаляемой записи</tspan></text>
+<text x="45" y="718" class="body" text-anchor="start"><tspan x="45" dy="0">D1 предоставляет права через 1.0. Обозначения E и D на всех уровнях относятся к одним и тем же объектам.</tspan></text>
+</svg>

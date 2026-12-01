@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="ER-01. Логическая модель данных"><title>ER-01. Логическая модель данных</title><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#42655d"/></marker><style>.background{fill:#f8faf8}.box,.store,.external,.node,.lane,.end{stroke:#365952;stroke-width:1.5}.box{fill:#fff}.store{fill:#edf5ff}.external{fill:#fff5df}.node{fill:#e3f1e9}.lane{fill:#f0f5f3}.end{fill:#fff;stroke-width:3}.flow,.branch{fill:none;stroke:#42655d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.branch{stroke:#8a9f98}.heading,.subtitle,.label,.body,.small{fill:#183832;font-family:Arial,sans-serif}.heading{font-size:25px;font-weight:bold}.label{font-size:16px;font-weight:bold}.subtitle,.body{font-size:15px}.small{font-size:13px}.subtitle{fill:#4f6b64}</style></defs>
+<rect x="0" y="0" width="1080" height="540" rx="0" class="background"/>
+<text x="35" y="43" class="heading" text-anchor="start"><tspan x="35" dy="0">ER-01. Логическая модель данных</tspan></text>
+<text x="35" y="70" class="subtitle" text-anchor="start"><tspan x="35" dy="0">PK — первичный ключ · FK — обязательный внешний ключ · UQ — уникальность</tspan></text>
+<rect x="50" y="112" width="230" height="95" rx="9" class="box"/>
+<text x="165" y="139" class="label" text-anchor="middle"><tspan x="165" dy="0">Поле · Field</tspan></text>
+<text x="165" y="163" class="small" text-anchor="middle"><tspan x="165" dy="0">PK id · UQ name</tspan><tspan x="165" dy="20">area_ha &gt; 0</tspan></text>
+<rect x="50" y="253" width="230" height="95" rx="9" class="box"/>
+<text x="165" y="280" class="label" text-anchor="middle"><tspan x="165" dy="0">Культура · Crop</tspan></text>
+<text x="165" y="304" class="small" text-anchor="middle"><tspan x="165" dy="0">PK id · UQ name</tspan></text>
+<rect x="50" y="394" width="230" height="95" rx="9" class="box"/>
+<text x="165" y="421" class="label" text-anchor="middle"><tspan x="165" dy="0">Сезон · Season</tspan></text>
+<text x="165" y="445" class="small" text-anchor="middle"><tspan x="165" dy="0">PK id · UQ name</tspan><tspan x="165" dy="20">start_date, end_date</tspan></text>
+<polyline points="280,156 350,156 350,249 410,249" class="flow"/>
+<polyline points="280,294 410,294" class="flow"/>
+<polyline points="280,436 350,436 350,339 410,339" class="flow"/>
+<polyline points="650,294 800,294" class="flow"/>
+<text x="295" y="150" class="small" text-anchor="middle"><tspan x="295" dy="0">1</tspan></text>
+<text x="295" y="286" class="small" text-anchor="middle"><tspan x="295" dy="0">1</tspan></text>
+<text x="295" y="429" class="small" text-anchor="middle"><tspan x="295" dy="0">1</tspan></text>
+<text x="386" y="240" class="small" text-anchor="middle"><tspan x="386" dy="0">0..N</tspan></text>
+<text x="386" y="286" class="small" text-anchor="middle"><tspan x="386" dy="0">0..N</tspan></text>
+<text x="386" y="330" class="small" text-anchor="middle"><tspan x="386" dy="0">0..N</tspan></text>
+<text x="664" y="286" class="small" text-anchor="middle"><tspan x="664" dy="0">1</tspan></text>
+<text x="776" y="286" class="small" text-anchor="middle"><tspan x="776" dy="0">0..N</tspan></text>
+<rect x="410" y="211" width="240" height="170" rx="9" class="node"/>
+<text x="530" y="238" class="label" text-anchor="middle"><tspan x="530" dy="0">Посев · Planting</tspan></text>
+<text x="530" y="262" class="small" text-anchor="middle"><tspan x="530" dy="0">PK id</tspan><tspan x="530" dy="20">FK field_id, crop_id, season_id</tspan><tspan x="530" dy="20">planted_on</tspan></text>
+<rect x="800" y="226" width="230" height="137" rx="9" class="box"/>
+<text x="915" y="253" class="label" text-anchor="middle"><tspan x="915" dy="0">Работа · WorkEntry</tspan></text>
+<text x="915" y="277" class="small" text-anchor="middle"><tspan x="915" dy="0">PK id · FK planting_id</tspan><tspan x="915" dy="20">work_date, title</tspan><tspan x="915" dy="20">cost ≥ 0, notes</tspan></text>
+</svg>

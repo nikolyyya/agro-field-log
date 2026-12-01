@@ -14,6 +14,13 @@ export const login = async (username, password) => {
   }
 };
 
+export const getCurrentUser = async (token) => {
+  const response = await api.get('auth/me/', {
+    headers: { Authorization: 'Token ' + token },
+  });
+  return response.data;
+};
+
 export const logout = () => {
   localStorage.removeItem('token');
 };

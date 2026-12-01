@@ -4,7 +4,7 @@ from rest_framework.decorators import api_view, authentication_classes, permissi
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
-from field_log.authentication import LoginView
+from field_log.authentication import LoginView, current_user
 
 
 @api_view(["GET"])
@@ -18,5 +18,6 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/health/", health, name="health"),
     path("api/auth/token/", LoginView.as_view(), name="auth-token"),
+    path("api/auth/me/", current_user, name="auth-me"),
     path("api/", include("field_log.urls")),
 ]

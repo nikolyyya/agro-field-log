@@ -64,6 +64,30 @@ class AccessTests(APITestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.data, {"username": self.agronomist.username})
 
+    def test_current_user_returns_actual_permissions(self):
+        url = reverse("auth-me")
+        self.assertEqual(self.client.get(url).status_code, 401)
+
+        for user, view_journal, edit, report in (
+            (self.agronomist, True, True, False),
+            (self.manager, True, False, True),
+            (self.unassigned, False, False, False),
+        ):
+            with self.subTest(user=user.username):
+                token = Token.objects.create(user=user)
+                response = self.client.get(url, HTTP_AUTHORIZATION=f"Token {token.key}")
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.json(), {
+                    "username": user.username,
+                    "permissions": {
+                        "view_journal": view_journal,
+                        "add_work_entry": edit,
+                        "change_work_entry": edit,
+                        "delete_work_entry": edit,
+                        "view_cost_report": report,
+                    },
+                })
+
     def test_journal_and_report_permissions_by_role(self):
         factory = APIRequestFactory()
         permission = JournalModelPermissions()

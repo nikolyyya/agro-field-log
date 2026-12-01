@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="550" viewBox="0 0 1300 550" role="img" aria-label="A0. Декомпозиция полевого журнала"><title>A0. Декомпозиция полевого журнала</title><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#42655d"/></marker><style>.background{fill:#f8faf8}.box,.store,.external,.node,.lane,.end{stroke:#365952;stroke-width:1.5}.box{fill:#fff}.store{fill:#edf5ff}.external{fill:#fff5df}.node{fill:#e3f1e9}.lane{fill:#f0f5f3}.end{fill:#fff;stroke-width:3}.flow,.branch{fill:none;stroke:#42655d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.branch{stroke:#8a9f98}.heading,.subtitle,.label,.body,.small{fill:#183832;font-family:Arial,sans-serif}.heading{font-size:25px;font-weight:bold}.label{font-size:16px;font-weight:bold}.subtitle,.body{font-size:15px}.small{font-size:13px}.subtitle{fill:#4f6b64}</style></defs>
+<rect x="0" y="0" width="1300" height="550" rx="0" class="background"/>
+<text x="35" y="43" class="heading" text-anchor="start"><tspan x="35" dy="0">A0. Декомпозиция полевого журнала</tspan></text>
+<text x="35" y="70" class="subtitle" text-anchor="start"><tspan x="35" dy="0">IDEF0 · Связи между функциями и границей системы</tspan></text>
+<rect x="55" y="236" width="255" height="85" rx="9" class="node"/>
+<text x="182.5" y="263" class="label" text-anchor="middle"><tspan x="182.5" dy="0">A1 · Проверить доступ</tspan></text>
+<text x="182.5" y="287" class="small" text-anchor="middle"><tspan x="182.5" dy="0">Учётные данные и токен</tspan></text>
+<rect x="365" y="236" width="255" height="85" rx="9" class="node"/>
+<text x="492.5" y="263" class="label" text-anchor="middle"><tspan x="492.5" dy="0">A2 · Поддержать справочники</tspan></text>
+<text x="492.5" y="287" class="small" text-anchor="middle"><tspan x="492.5" dy="0">Поля, культуры, сезоны и посевы</tspan></text>
+<rect x="675" y="236" width="255" height="85" rx="9" class="node"/>
+<text x="802.5" y="263" class="label" text-anchor="middle"><tspan x="802.5" dy="0">A3 · Вести журнал</tspan></text>
+<text x="802.5" y="287" class="small" text-anchor="middle"><tspan x="802.5" dy="0">Запись, чтение и проверка даты</tspan></text>
+<rect x="985" y="236" width="255" height="85" rx="9" class="node"/>
+<text x="1112.5" y="263" class="label" text-anchor="middle"><tspan x="1112.5" dy="0">A4 · Рассчитать затраты</tspan></text>
+<text x="1112.5" y="287" class="small" text-anchor="middle"><tspan x="1112.5" dy="0">Итог и затраты на гектар</tspan></text>
+<text x="183" y="124" class="small" text-anchor="middle"><tspan x="183" dy="0">Права доступа</tspan></text>
+<polyline points="283,133 283,236" class="flow" marker-end="url(#arr)"/>
+<text x="183" y="158" class="small" text-anchor="middle"><tspan x="183" dy="0">I1 · Учётные данные / токен</tspan></text>
+<polyline points="88,168 40,168 40,258 55,258" class="flow" marker-end="url(#arr)"/>
+<text x="183" y="447" class="small" text-anchor="middle"><tspan x="183" dy="0">Django, React</tspan></text>
+<polyline points="183,430 183,321" class="flow" marker-end="url(#arr)"/>
+<polyline points="310,302 327,302 327,366 276,366" class="flow" marker-end="url(#arr)"/>
+<text x="183" y="393" class="small" text-anchor="middle"><tspan x="183" dy="0">O1 · Токен, профиль или отказ</tspan></text>
+<text x="493" y="124" class="small" text-anchor="middle"><tspan x="493" dy="0">Ограничения модели</tspan></text>
+<polyline points="593,133 593,236" class="flow" marker-end="url(#arr)"/>
+<text x="493" y="158" class="small" text-anchor="middle"><tspan x="493" dy="0">I2 · Данные справочников</tspan></text>
+<polyline points="398,168 350,168 350,258 365,258" class="flow" marker-end="url(#arr)"/>
+<text x="493" y="447" class="small" text-anchor="middle"><tspan x="493" dy="0">Django Admin, ORM</tspan></text>
+<polyline points="493,430 493,321" class="flow" marker-end="url(#arr)"/>
+<polyline points="620,302 637,302 637,366 586,366" class="flow" marker-end="url(#arr)"/>
+<text x="493" y="393" class="small" text-anchor="middle"><tspan x="493" dy="0">O2 · Справочные данные</tspan></text>
+<text x="803" y="124" class="small" text-anchor="middle"><tspan x="803" dy="0">Права и границы сезона</tspan></text>
+<polyline points="903,133 903,236" class="flow" marker-end="url(#arr)"/>
+<text x="803" y="158" class="small" text-anchor="middle"><tspan x="803" dy="0">I3 · Данные записей и запросы</tspan></text>
+<polyline points="708,168 660,168 660,258 675,258" class="flow" marker-end="url(#arr)"/>
+<text x="803" y="447" class="small" text-anchor="middle"><tspan x="803" dy="0">React, DRF, SQLite</tspan></text>
+<polyline points="803,430 803,321" class="flow" marker-end="url(#arr)"/>
+<polyline points="930,302 947,302 947,366 896,366" class="flow" marker-end="url(#arr)"/>
+<text x="803" y="393" class="small" text-anchor="middle"><tspan x="803" dy="0">O3 · Журнал, запись или ошибка</tspan></text>
+<text x="1113" y="124" class="small" text-anchor="middle"><tspan x="1113" dy="0">Права и формула</tspan></text>
+<polyline points="1213,133 1213,236" class="flow" marker-end="url(#arr)"/>
+<text x="1113" y="158" class="small" text-anchor="middle"><tspan x="1113" dy="0">I4 · Фильтры отчёта</tspan></text>
+<polyline points="1018,168 970,168 970,258 985,258" class="flow" marker-end="url(#arr)"/>
+<text x="1113" y="447" class="small" text-anchor="middle"><tspan x="1113" dy="0">React, DRF, SQLite</tspan></text>
+<polyline points="1113,430 1113,321" class="flow" marker-end="url(#arr)"/>
+<polyline points="1240,302 1257,302 1257,366 1206,366" class="flow" marker-end="url(#arr)"/>
+<text x="1113" y="393" class="small" text-anchor="middle"><tspan x="1113" dy="0">O4 · Сводка затрат</tspan></text>
+<polyline points="310,275 365,275" class="flow" marker-end="url(#arr)"/>
+<polyline points="620,275 675,275" class="flow" marker-end="url(#arr)"/>
+<polyline points="930,275 985,275" class="flow" marker-end="url(#arr)"/>
+<text x="337" y="267" class="small" text-anchor="middle"><tspan x="337" dy="0">Права</tspan></text>
+<text x="646" y="267" class="small" text-anchor="middle"><tspan x="646" dy="0">Посевы</tspan></text>
+<text x="953" y="267" class="small" text-anchor="middle"><tspan x="953" dy="0">Работы</tspan></text>
+<text x="650" y="508" class="body" text-anchor="middle"><tspan x="650" dy="0">A1 подтверждает право для A2–A4. A4 читает площадь поля, сезон и посевы A2.</tspan></text>
+</svg>

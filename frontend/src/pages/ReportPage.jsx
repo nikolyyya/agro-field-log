@@ -1,6 +1,6 @@
 // frontend/src/pages/ReportPage.jsx
 import React, { useState, useEffect } from 'react';
-import axios from 'axios';
+import { getCostReport, getFields, getSeasons } from '../api/journal';
 
 const ReportPage = () => {
   const [reportData, setReportData] = useState([]);
@@ -10,22 +10,22 @@ const ReportPage = () => {
   const [filters, setFilters] = useState({ field: '', season: '' });
   const [error, setError] = useState('');
   useEffect(() => {
+    let active = true;
     const loadData = async () => {
       setLoading(true);
       setError('');
       try {
-        const token = localStorage.getItem('token');
-        const headers = { Authorization: `Token ${token}` };
-        const [reportRes, fieldsRes, seasonsRes] = await Promise.all([
-          axios.get('/api/reports/costs/', { params: filters, headers }),
-          axios.get('/api/fields/', { headers }),
-          axios.get('/api/seasons/', { headers })
+        const [rows, fields, seasons] = await Promise.all([
+          getCostReport(filters),
+          getFields(),
+          getSeasons()
         ]);
-        setReportData(reportRes.data);
-        setFields(fieldsRes.data);
-        setSeasons(seasonsRes.data);
+        if (!active) return;
+        setReportData(rows);
+        setFields(fields);
+        setSeasons(seasons);
       } catch (err) {
-        console.error(err);
+        if (!active) return;
         if (err.response?.status === 403) {
           setError('У вас нет прав для просмотра отчета.');
         } else if (err.response?.status === 401) {
@@ -35,10 +35,11 @@ const ReportPage = () => {
           setError('Не удалось загрузить отчет. Проверьте соединение.');
         }
       } finally {
-        setLoading(false);
+        if (active) setLoading(false);
       }
     };
     loadData();
+    return () => { active = false; };
   }, [filters]);
   const handleReset = () => {
     setFilters({ field: '', season: '' });
@@ -49,13 +50,11 @@ const ReportPage = () => {
       maximumFractionDigits: 2 
     }).format(value);
   };
-  if (loading) return <div style={{ textAlign: 'center', padding: '50px' }}>⏳ Загрузка отчета...</div>;
-  if (error) return <div style={{ color: 'red', textAlign: 'center', padding: '50px' }}>❌ {error}</div>;
   return (
     <div style={{ padding: '20px' }}>
       <h2>Отчёт по затратам</h2>
       <div style={{ marginBottom: '20px', display: 'flex', gap: '10px', alignItems: 'center' }}>
-        <select 
+        <select aria-label="Поле"
           value={filters.field} 
           onChange={(e) => setFilters(prev => ({ ...prev, field: e.target.value }))}
           style={{ padding: '8px' }}
@@ -63,7 +62,7 @@ const ReportPage = () => {
           <option value="">Все поля</option>
           {fields.map(f => <option key={f.id} value={f.id}>{f.name}</option>)}
         </select>
-        <select 
+        <select aria-label="Сезон"
           value={filters.season} 
           onChange={(e) => setFilters(prev => ({ ...prev, season: e.target.value }))}
           style={{ padding: '8px' }}
@@ -73,7 +72,9 @@ const ReportPage = () => {
         </select>
         <button onClick={handleReset} style={{ padding: '8px 16px' }}>Сбросить</button>
       </div>
-      {reportData.length === 0 ? (
+      {loading && <p role="status">Загрузка отчёта…</p>}
+      {error && <p role="alert">{error}</p>}
+      {!loading && !error && (reportData.length === 0 ? (
         <p style={{ textAlign: 'center', color: '#666' }}>📭 Нет данных для отображения</p>
       ) : (
         <table style={{ width: '100%', borderCollapse: 'collapse' }}>
@@ -88,7 +89,7 @@ const ReportPage = () => {
           </thead>
           <tbody>
             {reportData.map(row => (
-              <tr key={`${row.field_id}-${row.season_id}`}>
+              <tr key={`${row.field}-${row.season}`}>
                 <td style={{ padding: '10px', border: '1px solid #ddd' }}>{row.field_name}</td>
                 <td style={{ padding: '10px', border: '1px solid #ddd' }}>{row.season_name}</td>
                 <td style={{ padding: '10px', border: '1px solid #ddd', textAlign: 'right' }}>{row.area_ha}</td>
@@ -98,7 +99,7 @@ const ReportPage = () => {
             ))}
           </tbody>
         </table>
-      )}
+      ))}
     </div>
   );
 };

@@ -1,8 +1,10 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('shows the login form before authentication', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Вход в систему' })).toBeInTheDocument();
+  expect(screen.getByLabelText('Логин:')).toBeInTheDocument();
+  expect(screen.getByLabelText('Пароль:')).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Войти' })).toBeInTheDocument();
 });

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="555" viewBox="0 0 1200 555" role="img" aria-label="DFD-0. Контекст системы"><title>DFD-0. Контекст системы</title><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#42655d"/></marker><style>.background{fill:#f8faf8}.box,.store,.external,.node,.lane,.end{stroke:#365952;stroke-width:1.5}.box{fill:#fff}.store{fill:#edf5ff}.external{fill:#fff5df}.node{fill:#e3f1e9}.lane{fill:#f0f5f3}.end{fill:#fff;stroke-width:3}.flow,.branch{fill:none;stroke:#42655d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.branch{stroke:#8a9f98}.heading,.subtitle,.label,.body,.small{fill:#183832;font-family:Arial,sans-serif}.heading{font-size:25px;font-weight:bold}.label{font-size:16px;font-weight:bold}.subtitle,.body{font-size:15px}.small{font-size:13px}.subtitle{fill:#4f6b64}</style></defs>
+<rect x="0" y="0" width="1200" height="555" rx="0" class="background"/>
+<text x="35" y="43" class="heading" text-anchor="start"><tspan x="35" dy="0">DFD-0. Контекст системы</tspan></text>
+<text x="35" y="70" class="subtitle" text-anchor="start"><tspan x="35" dy="0">Внешние участники и потоки через границу системы</tspan></text>
+<rect x="825" y="125" width="320" height="356" rx="9" class="node"/>
+<text x="985" y="152" class="label" text-anchor="middle"><tspan x="985" dy="0">0 · Полевой журнал</tspan></text>
+<text x="985" y="176" class="small" text-anchor="middle"><tspan x="985" dy="0">Учёт выполненных работ и затрат</tspan></text>
+<rect x="45" y="115" width="214" height="87" rx="9" class="external"/>
+<text x="152" y="142" class="label" text-anchor="middle"><tspan x="152" dy="0">E1 · Агроном</tspan></text>
+<polyline points="259,147 825,147" class="flow" marker-end="url(#arr)"/>
+<polyline points="825,182 259,182" class="flow" marker-end="url(#arr)"/>
+<text x="542" y="138" class="small" text-anchor="middle"><tspan x="542" dy="0">F01 · Учётные данные, токен, фильтры, изменения</tspan></text>
+<text x="542" y="173" class="small" text-anchor="middle"><tspan x="542" dy="0">F02 · Токен, профиль, справочники, журнал или ошибки</tspan></text>
+<rect x="45" y="255" width="214" height="87" rx="9" class="external"/>
+<text x="152" y="282" class="label" text-anchor="middle"><tspan x="152" dy="0">E2 · Руководитель</tspan></text>
+<polyline points="259,287 825,287" class="flow" marker-end="url(#arr)"/>
+<polyline points="825,322 259,322" class="flow" marker-end="url(#arr)"/>
+<text x="542" y="278" class="small" text-anchor="middle"><tspan x="542" dy="0">F03 · Учётные данные, токен, фильтры журнала и отчёта</tspan></text>
+<text x="542" y="313" class="small" text-anchor="middle"><tspan x="542" dy="0">F04 · Токен, профиль, справочники, журнал, отчёт или ошибки</tspan></text>
+<rect x="45" y="395" width="214" height="87" rx="9" class="external"/>
+<text x="152" y="422" class="label" text-anchor="middle"><tspan x="152" dy="0">E3 · Администратор</tspan></text>
+<polyline points="259,427 825,427" class="flow" marker-end="url(#arr)"/>
+<polyline points="825,462 259,462" class="flow" marker-end="url(#arr)"/>
+<text x="542" y="418" class="small" text-anchor="middle"><tspan x="542" dy="0">F05 · Данные справочников, пользователей и групп</tspan></text>
+<text x="542" y="453" class="small" text-anchor="middle"><tspan x="542" dy="0">F06 · Состояние объектов или ошибки формы</tspan></text>
+<text x="45" y="524" class="body" text-anchor="start"><tspan x="45" dy="0">F01–F06 объединяют связанные запросы и ответы. Хранилища раскрыты на следующих уровнях.</tspan></text>
+</svg>

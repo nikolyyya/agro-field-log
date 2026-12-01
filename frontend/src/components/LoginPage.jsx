@@ -16,9 +16,11 @@ const LoginPage = ({ onLoginSuccess }) => {
     try {
       const data = await login(username, password);
       localStorage.setItem('token', data.token); 
-      onLoginSuccess(); 
+      onLoginSuccess(data.token);
     } catch (err) {
-      if (err.non_field_errors) {
+      if (err.detail) {
+        setError(err.detail);
+      } else if (err.non_field_errors) {
         setError(err.non_field_errors[0]);
       } else if (err.username || err.password) {
         setError('Неверный логин или пароль');
@@ -41,9 +43,10 @@ const LoginPage = ({ onLoginSuccess }) => {
 
       <form onSubmit={handleSubmit}>
         <div style={{ marginBottom: '15px' }}>
-          <label style={{ display: 'block', marginBottom: '5px' }}>Логин:</label>
+          <label htmlFor="login-username" style={{ display: 'block', marginBottom: '5px' }}>Логин:</label>
           <input
             type="text"
+            id="login-username"
             value={username}
             onChange={(e) => setUsername(e.target.value)}
             required
@@ -53,9 +56,10 @@ const LoginPage = ({ onLoginSuccess }) => {
         </div>
         
         <div style={{ marginBottom: '15px' }}>
-          <label style={{ display: 'block', marginBottom: '5px' }}>Пароль:</label>
+          <label htmlFor="login-password" style={{ display: 'block', marginBottom: '5px' }}>Пароль:</label>
           <input
             type="password"
+            id="login-password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required

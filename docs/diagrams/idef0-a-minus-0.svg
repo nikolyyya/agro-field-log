@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="520" viewBox="0 0 1140 520" role="img" aria-label="A-0. Учитывать полевые работы и затраты"><title>A-0. Учитывать полевые работы и затраты</title><defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#42655d"/></marker><style>.background{fill:#f8faf8}.box,.store,.external,.node,.lane,.end{stroke:#365952;stroke-width:1.5}.box{fill:#fff}.store{fill:#edf5ff}.external{fill:#fff5df}.node{fill:#e3f1e9}.lane{fill:#f0f5f3}.end{fill:#fff;stroke-width:3}.flow,.branch{fill:none;stroke:#42655d;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.branch{stroke:#8a9f98}.heading,.subtitle,.label,.body,.small{fill:#183832;font-family:Arial,sans-serif}.heading{font-size:25px;font-weight:bold}.label{font-size:16px;font-weight:bold}.subtitle,.body{font-size:15px}.small{font-size:13px}.subtitle{fill:#4f6b64}</style></defs>
+<rect x="0" y="0" width="1140" height="520" rx="0" class="background"/>
+<text x="35" y="43" class="heading" text-anchor="start"><tspan x="35" dy="0">A-0. Учитывать полевые работы и затраты</tspan></text>
+<text x="35" y="70" class="subtitle" text-anchor="start"><tspan x="35" dy="0">IDEF0 · Контекстная диаграмма</tspan></text>
+<rect x="405" y="215" width="330" height="136" rx="9" class="node"/>
+<text x="570" y="242" class="label" text-anchor="middle"><tspan x="570" dy="0">A0 · Вести полевой журнал</tspan></text>
+<text x="570" y="266" class="small" text-anchor="middle"><tspan x="570" dy="0">и рассчитывать затраты</tspan></text>
+<text x="180" y="109" class="label" text-anchor="middle"><tspan x="180" dy="0">Входы (I)</tspan></text>
+<text x="570" y="120" class="label" text-anchor="middle"><tspan x="570" dy="0">Управления (C)</tspan></text>
+<text x="970" y="109" class="label" text-anchor="middle"><tspan x="970" dy="0">Выходы (O)</tspan></text>
+<text x="570" y="448" class="label" text-anchor="middle"><tspan x="570" dy="0">Механизмы (M)</tspan></text>
+<text x="570" y="149" class="body" text-anchor="middle"><tspan x="570" dy="0">Права доступа, сезонные ограничения,</tspan><tspan x="570" dy="20">формула и точность расчёта</tspan></text>
+<polyline points="570,180 570,215" class="flow" marker-end="url(#arr)"/>
+<text x="570" y="471" class="body" text-anchor="middle"><tspan x="570" dy="0">Агроном, руководитель, администратор,</tspan><tspan x="570" dy="20">React, Django REST Framework, Django Admin, SQLite</tspan></text>
+<polyline points="570,432 570,351" class="flow" marker-end="url(#arr)"/>
+<text x="50" y="230" class="small" text-anchor="start"><tspan x="50" dy="0">I1 · Учётные данные / токен</tspan></text>
+<polyline points="50,236 405,236" class="flow" marker-end="url(#arr)"/>
+<text x="50" y="260" class="small" text-anchor="start"><tspan x="50" dy="0">I2 · Данные справочников</tspan></text>
+<polyline points="50,266 405,266" class="flow" marker-end="url(#arr)"/>
+<text x="50" y="290" class="small" text-anchor="start"><tspan x="50" dy="0">I3 · Данные записей и запросы</tspan></text>
+<polyline points="50,296 405,296" class="flow" marker-end="url(#arr)"/>
+<text x="50" y="320" class="small" text-anchor="start"><tspan x="50" dy="0">I4 · Фильтры отчёта</tspan></text>
+<polyline points="50,326 405,326" class="flow" marker-end="url(#arr)"/>
+<text x="760" y="230" class="small" text-anchor="start"><tspan x="760" dy="0">O1 · Токен, профиль или отказ</tspan></text>
+<polyline points="735,236 1080,236" class="flow" marker-end="url(#arr)"/>
+<text x="760" y="260" class="small" text-anchor="start"><tspan x="760" dy="0">O2 · Справочные данные</tspan></text>
+<polyline points="735,266 1080,266" class="flow" marker-end="url(#arr)"/>
+<text x="760" y="290" class="small" text-anchor="start"><tspan x="760" dy="0">O3 · Журнал, запись или ошибка</tspan></text>
+<polyline points="735,296 1080,296" class="flow" marker-end="url(#arr)"/>
+<text x="760" y="320" class="small" text-anchor="start"><tspan x="760" dy="0">O4 · Сводка затрат</tspan></text>
+<polyline points="735,326 1080,326" class="flow" marker-end="url(#arr)"/>
+</svg>
